@@ -1,0 +1,16 @@
+BipartiteSat  Python 3.12.14
+1209.3598v2.pdf  15 pages  SHA256 aaf3fdd2613c743aba5966654349924df1c767f9bf96c15620e4f80b0794d599
+1402.2471v3.pdf  11 pages  SHA256 ad2cde3130ac299909d073286b6317514ff36a4e81b99802535a831ac5eded66
+2009.07651v2.pdf  19 pages  SHA256 981886e33ccb28fab922e0699a08445931a6dc03c1717982e0931e8938cfd5f6
+Semisaturation-24437786.pdf  20 pages  SHA256 a839e997e8632c830c4e78599544f4118a8a4b7fd10294395dc23f26e7709ba6
+All 512 three-by-three matrices, t=3: both checkers agree.
+Published template: 192 admissible (n,t) pairs checked.
+n=7, t=5: 29 edges. Deletion and addition controls both rejected.
+This checks constructions, not optimality or the conjectured lower bound.
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Checked all 9 package revisions. Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842.
+BipartiteSat.lean  SHA256 a1e53450d5adce3c4cca289aaaa3768b8ddf578e856ef1de7e570de71d612734
+'BipartiteSat.rows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.surplus_identity' depends on axioms: [propext, Quot.sound]
+'BipartiteSat.two_forces_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 3 starter lemmas. Research targets are definitions only.

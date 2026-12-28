@@ -1,0 +1,66 @@
+Lean 4.36.0 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9.
+Mathlib fc4f59e577feb1a4956671bc04ac18aaaf8cd842. All dependency pins matched.
+BipartiteSat  Python 3.12.14
+1209.3598v2.pdf  15 pages  SHA256 aaf3fdd2613c743aba5966654349924df1c767f9bf96c15620e4f80b0794d599
+1402.2471v3.pdf  11 pages  SHA256 ad2cde3130ac299909d073286b6317514ff36a4e81b99802535a831ac5eded66
+2009.07651v2.pdf  19 pages  SHA256 981886e33ccb28fab922e0699a08445931a6dc03c1717982e0931e8938cfd5f6
+Semisaturation-24437786.pdf  20 pages  SHA256 a839e997e8632c830c4e78599544f4118a8a4b7fd10294395dc23f26e7709ba6
+All 512 three-by-three matrices, t=3: both checkers agree.
+Published template: 192 admissible (n,t) pairs checked.
+n=7, t=5: 29 edges. Deletion and addition controls both rejected.
+This checks constructions, not optimality or the conjectured lower bound.
+BipartiteSat.lean  sha256 a1e53450d5adce3c4cca289aaaa3768b8ddf578e856ef1de7e570de71d612734
+'BipartiteSat.rows_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.surplus_identity' depends on axioms: [propext, Quot.sound]
+'BipartiteSat.two_forces_equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Basics.lean  sha256 e74cf89cb843123717e1888b6c25df0ec787d3ebe3612fdd012dcf2ab5e92298
+BipartiteSat/Bridge.lean  sha256 2a17a03bccf127ff32a30b34135a6005f506e60965cad1a4ccee68300c1c0b30
+'BipartiteSat.Five.total_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Upper.lean  sha256 59914fb1a59bdf8efe247c89daa920e97adbad757d1a044585dcad867fc3c4cb
+'BipartiteSat.Five.model_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.model_total' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Counts.lean  sha256 6d0128cd421ee1775c666195007122c9b09d86a29c9bfde27ec168ae1d2889f6
+BipartiteSat/Reach.lean  sha256 4d8ec73a02ca8bb967b9b5ebc4c915dee7ff9537bd6946c715cbe633e5c292bc
+'BipartiteSat.Five.pick_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.outside_surplus' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Second.lean  sha256 ab6625568647fd8600764a792e649a08ffa74b6169eca52d8cdc4c8b47bb9912
+'BipartiteSat.Five.second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.few_missed' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Simple.lean  sha256 4523747771ebc01d1c36e7eb09a447e7c0d9138cc5c81b8dc9df4ed90e2744f7
+'BipartiteSat.Five.special_many' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.adjacent' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Anchor.lean  sha256 4e4604cc6a0a5c29025fa261560a41735cc2f29d94de1608ddcae2678baa32cb
+'BipartiteSat.Five.one_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Minimum.lean  sha256 a6c15820c806d15b59ac24d602bab15487cb188a2de0ef83235e53c97b9a9a4b
+'BipartiteSat.Five.simple_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.high_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Pivot.lean  sha256 427fe5a6279ea89d0d8a807790feb70fc778817e5c21b637521f2f5bb9b372c3
+'BipartiteSat.Five.surplus_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.ledger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.small_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Labels.lean  sha256 8bc16bce893b853e36f3129c2e9a46499f42b863a415442422f54244bed015be
+'BipartiteSat.Five.alternative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.seen' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Select.lean  sha256 f2dded2cd8f8fe0ba31a345cbc665e4996ebf3f54165b81a7860193ef1d2fba6
+'BipartiteSat.Five.clean_column' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.force_multi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.hub' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.three' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Hub.lean  sha256 89822a451fe493e31ffa9b3b9a6b50895c3b3897a61b724097d7049eb03e8d6c
+'BipartiteSat.Five.missing_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.full_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Missing.lean  sha256 64f03e1f87e5c015ae17fb7328c1298d721b97e3604c1f8d6e57aa9792fe80b5
+'BipartiteSat.Five.missing_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Full.lean  sha256 20a491b9885923a1babdd1548a9f45cb68cfc62096cf35f5a70fa15eb7bcf356
+'BipartiteSat.Five.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.full_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.pivot_impossible' depends on axioms: [propext, Classical.choice, Quot.sound]
+BipartiteSat/Answer.lean  sha256 f8cb43527b24bb8bd402bf5239dd547e56ea47dc571ef20eb4908bbaba76cee4
+'BipartiteSat.Five.lower_matrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.exact_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BipartiteSat.Five.solved' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS. Rebuilt 17 modules and audited 37 declarations.

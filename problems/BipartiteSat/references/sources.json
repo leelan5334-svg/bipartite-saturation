@@ -1,0 +1,30 @@
+[
+  {
+    "file": "1209.3598v2.pdf",
+    "source": "https://arxiv.org/pdf/1209.3598v2",
+    "sha256": "aaf3fdd2613c743aba5966654349924df1c767f9bf96c15620e4f80b0794d599",
+    "pages": 15,
+    "bytes": 232456
+  },
+  {
+    "file": "1402.2471v3.pdf",
+    "source": "https://arxiv.org/pdf/1402.2471v3",
+    "sha256": "ad2cde3130ac299909d073286b6317514ff36a4e81b99802535a831ac5eded66",
+    "pages": 11,
+    "bytes": 163226
+  },
+  {
+    "file": "2009.07651v2.pdf",
+    "source": "https://arxiv.org/pdf/2009.07651v2",
+    "sha256": "981886e33ccb28fab922e0699a08445931a6dc03c1717982e0931e8938cfd5f6",
+    "pages": 19,
+    "bytes": 402191
+  },
+  {
+    "file": "Semisaturation-24437786.pdf",
+    "source": "https://zenodo.org/api/records/24437786/files/Biclique_Semisaturation.pdf/content",
+    "sha256": "a839e997e8632c830c4e78599544f4118a8a4b7fd10294395dc23f26e7709ba6",
+    "pages": 20,
+    "bytes": 503175
+  }
+]

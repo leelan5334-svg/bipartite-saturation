@@ -1,0 +1,26 @@
+[BipEx2]
+Direct rectangle tests. Rows sorted to remove permutations, columns kept labelled.
+1 by 1: 2 row orbits, 3 parameter pairs. K(2,t) minima for t=2..2: [1].
+1 by 2: 4 row orbits, 6 parameter pairs. K(2,t) minima for t=2..3: [2, 2].
+2 by 2: 10 row orbits, 6 parameter pairs. K(2,t) minima for t=2..3: [3, 4].
+1 by 3: 8 row orbits, 10 parameter pairs. K(2,t) minima for t=2..4: [3, 3, 3].
+2 by 3: 36 row orbits, 10 parameter pairs. K(2,t) minima for t=2..4: [4, 5, 6].
+3 by 3: 120 row orbits, 10 parameter pairs. K(2,t) minima for t=2..4: [5, 7, 9].
+1 by 4: 16 row orbits, 15 parameter pairs. K(2,t) minima for t=2..5: [4, 4, 4, 4].
+2 by 4: 136 row orbits, 15 parameter pairs. K(2,t) minima for t=2..5: [5, 6, 7, 8].
+3 by 4: 816 row orbits, 15 parameter pairs. K(2,t) minima for t=2..5: [6, 8, 10, 12].
+4 by 4: 3876 row orbits, 15 parameter pairs. K(2,t) minima for t=2..5: [7, 10, 12, 16].
+1 by 5: 32 row orbits, 21 parameter pairs. K(2,t) minima for t=2..6: [5, 5, 5, 5, 5].
+2 by 5: 528 row orbits, 21 parameter pairs. K(2,t) minima for t=2..6: [6, 7, 8, 9, 10].
+3 by 5: 5984 row orbits, 21 parameter pairs. K(2,t) minima for t=2..6: [7, 9, 11, 13, 15].
+4 by 5: 52360 row orbits, 21 parameter pairs. K(2,t) minima for t=2..6: [8, 11, 14, 17, 20].
+5 by 5: 376992 row orbits, 21 parameter pairs. K(2,t) minima for t=2..6: [9, 13, 16, 19, 25].
+PASS. 440920 row orbits, 210 quadruples (m,n,s,t), 420 minima.
+Checked edge counts and scalar optimization in 119574 further parameter cases.
+Cross-checked the two formulas on 83391 cases including empty hosts and forbidden graphs larger than the host.
+PASS. This is a finite check, separate from the proof of the symbolic inequalities.
+Unordered biclique saturation in rectangular hosts
+  biclique-saturation.pdf   sha256 28fdd2a5fa2ed498728a1717f3200dfd3eaa890126512ef1a1012ee6c4859c06
+  5 页，8318 个字符，最小文字页边距 23.7 pt。
+  16 个内部跳转，4 个外链框，23 个命名目标。
+  嵌入字体资源 17 项。标准字体资源 无。

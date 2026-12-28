@@ -1,0 +1,340 @@
+% Compile with Tectonic or XeLaTeX. The vector figure is supplied.
+\documentclass[11pt,a4paper]{article}
+\usepackage[a4paper,top=25mm,bottom=25mm,left=26mm,right=26mm,
+ headheight=14pt,headsep=8mm,footskip=13mm]{geometry}
+\usepackage{lmodern,amsmath,amssymb,amsthm,xcolor,fancyhdr,microtype,graphicx}
+\usepackage[unicode,colorlinks]{hyperref}
+\definecolor{accent}{HTML}{086962}
+\definecolor{ink}{HTML}{193345}
+\definecolor{quiet}{HTML}{526774}
+\hypersetup{pdftitle={Unordered biclique saturation in rectangular hosts},
+ pdfauthor={},pdfsubject={An exact formula for ordinary and strong saturation},
+ linkcolor=accent,citecolor=accent,urlcolor=accent}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{quiet}\scshape Unordered biclique saturation}
+\fancyhead[R]{\small\color{quiet}\nouppercase{\leftmark}}
+\renewcommand{\sectionmark}[1]{\markboth{#1}{}}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancyfoot[C]{\small\color{quiet}\thepage}
+\fancypagestyle{opening}{\fancyhf{}\renewcommand{\headrulewidth}{0pt}%
+  \fancyfoot[C]{\small\color{quiet}\thepage}}
+\setlength{\parindent}{1.3em}
+\linespread{1.115}
+\setlength{\parskip}{2.8pt}
+\setlength{\abovedisplayskip}{7pt plus 1pt minus 2pt}
+\setlength{\belowdisplayskip}{7pt plus 1pt minus 2pt}
+\setlength{\abovedisplayshortskip}{3pt plus 1pt}
+\setlength{\belowdisplayshortskip}{5pt plus 1pt}
+\emergencystretch=1.4em
+\widowpenalty=9500
+\clubpenalty=9500
+\raggedbottom
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newcommand{\floor}[1]{\left\lfloor #1\right\rfloor}
+\newcommand{\sat}{\operatorname{sat}}
+\newcommand{\ssat}{\operatorname{ssat}}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\abs}[1]{\lvert #1\rvert}
+\newcommand{\stage}[1]{\par\medskip\noindent\textbf{#1.}\enspace}
+\begin{document}
+\thispagestyle{opening}
+\noindent{\small\color{accent}\bfseries RESEARCH NOTE}\hfill
+{\small\color{quiet}\sffamily Working draft \enspace / \enspace 27 December 2026}\par
+\vspace{3pt}\noindent{\color{accent}\rule{\linewidth}{1.05pt}}\par
+\vspace{8pt}\noindent{\fontsize{22}{26}\selectfont\color{ink}\bfseries
+Unordered biclique saturation\\[2pt]in rectangular hosts\par}\vspace{12pt}
+\begin{list}{}{\setlength{\leftmargin}{1.5em}\setlength{\rightmargin}{1.5em}%
+  \setlength{\topsep}{0pt}\setlength{\parsep}{0pt}}
+\item\relax\small\noindent\textcolor{accent}{\textbf{Abstract.}}\enspace
+We determine the minimum number of edges in a subgraph of $K_{m,n}$ in
+which inserting any missing edge creates a new $K_{s,t}$ in either
+orientation. The minimum is unchanged if the starting graph must be
+$K_{s,t}$-free. The lower bound follows by measuring a matrix supported
+on the missing edges, first by columns and then by rows. In a balanced
+host the result gives the formula conjectured by Moshkovitz and Shapira.
+\end{list}
+\section{The formula}
+Write $G\subseteq K_{m,n}$ with vertex classes $I,J$. A copy of $K_{s,t}$
+is a complete rectangle with side lengths $s,t$ in either order. We call
+$G$ \emph{strongly saturated} if each missing edge, added on its own,
+lies in a new copy. We call it \emph{saturated} if it is also free of copies.
+Write $\ssat$ and $\sat$ for the respective minimum edge counts. Set
+$x_+=\max\{x,0\}$.
+\begin{theorem}\label{thm}
+Let $1\le s\le t$ and $0\le m\le n$. Put $p=s-1$, $r=t-1$ and
+\[
+  \Delta=\bigl((t-s)-(n-m)\bigr)_+,\qquad
+  k=\min\{(m-r)_+,\floor{\Delta/2}\}.
+\]
+Then
+\begin{equation}\label{cost}
+ \sat(K_{m,n},K_{s,t})=\ssat(K_{m,n},K_{s,t})
+ =mn-(m-p)_+(n-r)_+-k(\Delta-k).
+\end{equation}
+\end{theorem}
+\noindent
+In particular the last term vanishes if $n-m\ge t-s$. When $m=n=N$,
+the saving reaches $\floor{(t-s)^2/4}$ as soon as $N-r$ is at least
+$\floor{(t-s)/2}$.
+\begin{corollary}\label{bal}
+If $N\ge t-1+\floor{(t-s)/2}$, both minima are
+\[
+ (s+t-2)N-\floor{\frac{(s+t-2)^2}{4}}.
+\]
+For $K_{2,5}$ the answer is $5N-6$ for every $N\ge5$, and $N^2$ otherwise.
+\end{corollary}
+\noindent
+This follows from $pr+\floor{(r-p)^2/4}=\floor{(p+r)^2/4}$.
+The strong version was posed in \cite[Conjecture~1]{MS}. For ordinary
+saturation see \cite{GKS} and \cite[Conjecture~1.1]{CCH}. The balanced
+construction comes from \cite{MS}. Gan, Kor\'andi and Sudakov settled $K_{2,3}$.
+Chakraborti, Chen and Hasabnis proved the ordinary result when $t=s+1$
+and for $K_{2,4}$.
+
+The main step is a pair of rank bounds that hold simultaneously. The
+first family of measurements forces all columns into one subspace. This
+limits the information available to the second family, even when the
+rectangles witnessing saturation point in different directions. Section~5
+gives an elementary proof of the balanced lower bound for $s=2$.
+
+\newpage
+\section{Two rank bounds}
+Assume for now that $p\le r\le m\le n$. Let $G$ be strongly saturated
+and let $Z=mn-e(G)$. The space
+\[
+ \mathcal V=\{F\in\Q^{I\times J}:F_{ij}=0\mbox{ for all }ij\in E(G)\}
+\]
+has dimension $Z$. We will recover its entries using linear functionals
+on columns and rows.
+\begin{lemma}\label{rank}
+There are integers $0\le u\le m-p$ and $0\le v\le n-p$ such that
+\begin{align}
+ Z&\le u(n-r)+v\min\{m-r,m-p-u\},\label{one}\\
+ Z&\le v(m-r)+u\min\{n-r,n-p-v\}.\label{two}
+\end{align}
+\end{lemma}
+\begin{proof}
+Choose distinct rational numbers $x_i$ for $i\in I$. For every set of
+$p+1$ rows having at least $r$ common neighbours, distinguish one row
+$i$ and denote the other $p$ rows by $S$. Define a functional on $\Q^I$ by
+\[
+ \ell_{i,S}(f)=f(i)-P_{S,f}(x_i),
+ \qquad P_{S,f}(x_a)=f(a)\quad(a\in S),
+ \qquad \deg P_{S,f}<p.
+\]
+Here $P_{S,f}$ is the interpolation polynomial, taken to be zero if
+$p=0$. Each functional is supported on $\{i\}\cup S$, with coefficient
+one at $i$. It annihilates the $p$-dimensional space of evaluation
+vectors of polynomials of degree less than $p$. Moreover, on at least
+$r$ fixed columns of every $F\in\mathcal V$, all its inputs are zero.
+
+Choose a basis $\ell_1,\ldots,\ell_u$ from this family for its span.
+Use the same rule on $J$ to choose $h_1,\ldots,h_v$ acting on rows.
+The polynomial subspaces give $u\le m-p$ and $v\le n-p$.
+Write $A$ for applying all the $\ell_a$ to every column and $B$ for
+applying all the $h_b$ to every row.
+
+\stage{Recovery}
+Suppose $AF=BF=0$ and $ij$ is missing. If the copy created by
+inserting $ij$ uses $p+1$ rows, those rows already share $r$ columns
+other than $j$. Hence $\ell_{i,S}$ for the other rows $S$ is in the
+span of our chosen functionals. All entries in $S\times\{j\}$ are zero,
+so the vanishing of this functional gives $F_{ij}=0$. The other
+orientation uses $B$ in the same way. Thus $(A,B)$ is injective on
+$\mathcal V$.
+
+\stage{Rank on the kernel}
+We have $\operatorname{rank}A\le u(n-r)$. For $F\in\ker A$, every
+column lies in $K=\bigcap_a\ker\ell_a$, of dimension $m-u$.
+For each fixed $b$ the vector $z_b=(h_b(F_{i,*}))_{i\in I}$ is a
+linear combination of these columns. Thus $z_b\in K$, and it vanishes
+on $r$ fixed coordinates. This gives a dimension bound of $m-r$.
+Restriction of $K$ to any $p$ of those coordinates is onto by polynomial
+interpolation. Setting them to zero therefore gives the second bound
+$m-u-p$. Since $B$ is injective on $\ker A$, its image there has dimension
+$\dim\ker A$. It lies in a product of $v$ spaces with the two bounds
+just obtained. Rank-nullity now gives
+\[
+ Z=\operatorname{rank} A+\dim\ker A
+ \le u(n-r)+v\min\{m-r,m-u-p\}.
+\]
+This argument needs no independence between the $v$ output vectors.
+Interchanging $A$ and $B$ gives \eqref{two} with the same $u,v$.
+\end{proof}
+
+\newpage
+\section{Optimizing the missing edge count}
+Continue to assume $r\le m\le n$. Use the abbreviations
+\[
+  A=m-p,\qquad B=n-r,\qquad a=r-p,\qquad F(z)=z(A+B-z).
+\]
+The symbols $A,B$ in this section are integers. We first show that
+\begin{equation}\label{maximize}
+ Z\le \max_{a\le z\le A,\ z\in\mathbb Z} F(z).
+\end{equation}
+Only the two simultaneous inequalities of Lemma~\ref{rank} are needed.
+
+\stage{Both parameters at most $a$}
+The first inequality gives
+\[
+ Z\le a(n-r)+a(m-r)=F(a).
+\]
+
+\stage{The larger parameter is in $[a,A]$}
+If $u\ge v$ and $u\ge a$, use \eqref{one} and $m-p-u\ge0$ to get
+\[
+ Z\le u(n-r)+v(m-p-u)\le u(n-r)+u(m-p-u)=F(u).
+\]
+If $v\ge u$ and $a\le v\le A$, use \eqref{two} to get
+\[
+ Z\le v(m-r)+u(n-p-v)\le v(m-r)+v(n-p-v)=F(v).
+\]
+
+\stage{The larger parameter exceeds $A$}
+Only $v$ can exceed $A$. In this case $u\le A<v\le n-p$.
+Using \eqref{two} again,
+\[
+ Z\le v(m-r)+A(n-p-v)=A(n-p)-av
+    \le A(n-p)-aA=AB=F(A).
+\]
+This proves \eqref{maximize}.
+
+\stage{Evaluating the maximum}
+Substitute $z=A-j$, with $0\le j\le m-r$. The quadratic becomes
+\begin{equation}\label{quad}
+ F(A-j)=(A-j)(B+j)=AB+j(A-B-j).
+\end{equation}
+If $A\le B$, take $j=0$. Otherwise the last term is maximized by
+the integer $\floor{(A-B)/2}$, clipped to $m-r$ if necessary.
+Indeed its forward difference is $A-B-2j-1$. Since
+$A-B=(t-s)-(n-m)$, either choice gives $j=k$ from Theorem~\ref{thm}.
+Thus $Z\le AB+k(\Delta-k)$.
+
+\stage{Smaller hosts}
+If $m<p$ or $n<r$, no copy fits and every edge is required.
+For $p\le m<r\le n$, only the orientation with $p+1$ rows can occur.
+Column measurements alone recover the matrix, and their rank is
+at most $(m-p)(n-r)$. In all these cases $k=0$. This completes the
+lower bound for every strongly saturated graph.
+
+\newpage
+\section{An extremal graph}
+First let $r\le m\le n$ and set $d=m-p-k$. The bound $k\le m-r$
+implies $d\ge r-p$. Partition each side into three sets as follows.
+\[
+\begin{array}{c|ccc}
+ &\mbox{universal}&\mbox{remaining}&\mbox{regular}\\ \hline
+ I&p& k&d\\
+ J&p& k+n-m&d
+\end{array}
+\]
+Join each universal vertex to the entire opposite class. Join the two
+remaining sets completely. Between the two regular sets take an
+$(r-p)$-regular bipartite graph. For instance, label each set cyclically
+modulo $d$ and take the shifts $0,\ldots,r-p-1$. With $d=0$ both sets
+are empty. Use no other edges.
+
+\stage{Freeness}
+Regular vertices have degree $r$. When $k=0$, there are no remaining
+rows and each remaining column has degree $p$. When $k>0$,
+$k\le A-B$, so $d=A-k\ge B=n-r$. Each remaining row has degree
+$n-d\le r$, and each remaining column has degree $m-d\le r$.
+Thus on either side at most $p$ vertices have degree greater than $r$.
+A forbidden rectangle would require $p+1$ such vertices on one side.
+
+\stage{Saturation}
+Every missing edge has at least one regular endpoint. Upon insertion
+that endpoint has $r+1$ neighbours. These neighbours together with the
+endpoint and the $p$ universal vertices on its own side give a new copy.
+Counting by rows gives
+\[
+ e(G)=pn+dr+k(n-d)=mn-d(m+n-p-r-d).
+\]
+By \eqref{quad} this is precisely \eqref{cost}.
+
+\begin{center}
+\includegraphics[width=.96\linewidth]{blocks.pdf}
+\end{center}
+\vspace{-4pt}
+{\small\noindent\textcolor{accent}{\textbf{Figure 1.}}\enspace
+The same $36$ edges of $K_{7,8}$ are shown twice for $(s,t)=(2,6)$.
+The lines separate the three sets. Each plus sign marks one proposed
+insertion. The eleven enlarged dots complete its rectangle. Here
+$\Delta=3$, $k=1$ and $d=5$.\par}
+
+\stage{Smaller hosts}
+For $p\le m<r\le n$, take the union of $p$ full rows and $r$ full
+columns. A row outside the first $p$ has degree $r$, so inserting any missing
+edge completes a copy with those $p$ rows. The other orientation cannot
+fit. This gives $mn-(m-p)(n-r)$ edges. If $m<p$ or $n<r$, use the
+complete host. This proves Theorem~\ref{thm}.\nobreak\hfill\qedsymbol
+
+\newpage
+\section{An elementary argument for two rows}
+When $s=2$, one can also obtain the balanced lower bound by contracting
+vertices. We include this argument to explain the effect of counting
+in both orders without interpolation. Set $r=t-1\ge1$ and assume
+both classes have size $N\ge1$.
+
+On each class separately, form an auxiliary graph by joining two
+vertices when they have at least $r$ common neighbours in $G$. Let
+$a$ and $b$ be the numbers of components on the left and on the right.
+Each pair of components, one from each side, has an edge of $G$ between
+them. Indeed, take a vertex from each component. If they are nonadjacent,
+adding their edge creates a copy. On its two-vertex side the other
+vertex has $r$ old common neighbours with the chosen vertex. It is
+therefore in the same component and it was already adjacent to the
+opposite chosen vertex.
+
+Contract a spanning tree of each left component and keep a single edge
+for every repeated pair. Each contraction loses at least $r$ edges,
+since the right class has not changed. Contract the right components
+next. Each step still loses at least one edge, since at least one
+common neighbour survives the first round. The result is $K_{a,b}$.
+Counting also in the opposite order gives
+\begin{align*}
+ e(G)&\ge ab+r(N-a)+(N-b),\\
+ e(G)&\ge ab+(N-a)+r(N-b).
+\end{align*}
+Suppose $a\le b$, interchanging the classes if needed. Since
+$(a-1)b\ge(a-1)a$, the first bound yields
+\[
+  e(G)\ge tN-a(t-a)\ge tN-\floor{t^2/4}.
+\]
+Together with the construction, this proves Corollary~\ref{bal} for $s=2$.
+For example, $t=5$ gives $a(5-a)\le6$ and hence $e(G)\ge5N-6$.
+This explains the constant in the first case of the original problem.
+
+\stage{Formal verification}
+The accompanying Lean~4.36.0 development proves Theorem~\ref{thm}
+from a separate statement in terms of finite edge sets,
+\texttt{UnorderedBiclique.Claim}. The proof is
+\texttt{UnorderedBiclique.solved}. It also derives both prepared
+$K_{2,t}$ targets from the original insertion definition. The contraction
+argument above is supplementary. No finite enumeration enters the
+general proof.
+
+\begingroup\small
+\begin{thebibliography}{3}
+\markboth{An elementary argument for two rows}{}
+\raggedright
+\setlength{\itemsep}{3pt}
+\bibitem{CCH}
+D. Chakraborti, D. Q. Chen and M. Hasabnis.
+\emph{Minimizing the number of edges in $K_{s,t}$-saturated bipartite graphs}.
+\href{https://arxiv.org/abs/2009.07651}{arXiv:2009.07651},
+\href{https://doi.org/10.1137/20M1368835}{doi:10.1137/20M1368835}.
+\bibitem{GKS}
+W. Gan, D. Kor\'andi and B. Sudakov.
+\emph{$K_{s,t}$-saturated bipartite graphs}.
+\href{https://arxiv.org/abs/1402.2471}{arXiv:1402.2471}.
+\bibitem{MS}
+G. Moshkovitz and A. Shapira.
+\emph{Exact bounds for some hypergraph saturation problems}.
+\href{https://arxiv.org/abs/1209.3598}{arXiv:1209.3598}, Section~4.
+\end{thebibliography}
+\endgroup
+\end{document}

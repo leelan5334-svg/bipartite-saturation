@@ -1,0 +1,22 @@
+{
+  "commands": [
+    "tools/prove.py"
+  ],
+  "imports": [
+    "BipartiteSat.Answer",
+    "BipartiteSat.General.Check"
+  ],
+  "extra_paths": [],
+  "backend": "prove",
+  "dependency_env": [],
+  "count": 78,
+  "checkers": [
+    "nanoda_bin",
+    "con-leche",
+    "con-ron",
+    "leanchecker",
+    "leanchecker-paranoid",
+    "lean4lean"
+  ],
+  "bounded": false
+}
