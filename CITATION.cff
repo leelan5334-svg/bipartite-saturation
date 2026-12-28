@@ -1,0 +1,7 @@
+cff-version: "1.2.0"
+message: "Please credit bipartite-saturation, link to https://github.com/leelan5334-svg/bipartite-saturation and indicate whether you made changes. See ATTRIBUTION.md for examples."
+type: "software"
+title: "无序二部图的饱和数 (bipartite-saturation)"
+authors: [{"name": "bipartite-saturation"}]
+repository-code: "https://github.com/leelan5334-svg/bipartite-saturation"
+url: "https://github.com/leelan5334-svg/bipartite-saturation"
